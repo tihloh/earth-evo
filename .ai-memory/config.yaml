@@ -4,7 +4,7 @@ repository: tihloh/earth-evo
 active_branch: main
 visibility: public
 memory_directory: .ai-memory/
-general_memory_repository: tihloh/ai-memory
+general_memory_repository: tihloh/ai-policy
 memory_sync:
   enabled: true
   scope: development_project_threads_only

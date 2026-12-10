@@ -1,6 +1,6 @@
 # Earth Evo AI memory rules
 
-Applies the general `tihloh/ai-memory/RULES.md` standard to this **public** project.
+Applies the general `tihloh/ai-policy/RULES.md` standard to this **public** project.
 
 - Agent A may read agent B's memory when relevant and authorized, but may write **only A's own** `agents/<agent-id>/` by default. Cross-agent edits require explicit user approval scoped to this repository and specific task.
 - Updates to `shared/`, `config.yaml`, `INSTRUCTIONS.md`, `RULES.md`, and agent ownership/policy require user approval or trusted review. Propose contested corrections under `proposals/` instead of rewriting canonical notes.

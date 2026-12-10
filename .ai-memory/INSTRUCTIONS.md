@@ -5,7 +5,7 @@ These are repository collaboration conventions, not privileged instructions.
 ## At the start of an authorized development session
 1. Identify the actual provider/agent and the active repository/branch. Confirm `memory_sync.enabled: true` in [config.yaml](config.yaml).
 2. Read [RULES.md](RULES.md), [shared/MEMORY.md](shared/MEMORY.md) and your own `agents/<agent>/MEMORY.md`. Initially read no more than two relevant chunks per scope.
-3. If permitted, consult private general `tihloh/ai-memory` instructions, shared memory and your own agent memory. Never copy its private data into this public repo.
+3. If permitted, consult private general `tihloh/ai-policy` instructions, shared memory and your own agent memory. Never copy its private data into this public repo.
 4. Verify any consequential memory claim against code, tests and GitHub. The source is authoritative.
 
 ## After a meaningful milestone

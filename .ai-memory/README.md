@@ -2,7 +2,7 @@
 
 Project-specific memory for [tihloh/earth-evo](https://github.com/tihloh/earth-evo), enabled on accepted `main` for development threads through [config.yaml](config.yaml).
 
-Read the [instructions](INSTRUCTIONS.md), [rules](RULES.md), [shared facts](shared/MEMORY.md) and then **your own** `agents/<id>/MEMORY.md`, followed by at most two relevant memory chunks. Use private cross-project memory in `tihloh/ai-memory` only if authorized.
+Read the [instructions](INSTRUCTIONS.md), [rules](RULES.md), [shared facts](shared/MEMORY.md) and then **your own** `agents/<id>/MEMORY.md`, followed by at most two relevant memory chunks. Use private cross-project memory in `tihloh/ai-policy` only if authorized.
 
 The repository is **public**: everything committed to `.ai-memory/` is publicly readable. Do not copy secrets, sensitive data or private general-memory content here.
 
